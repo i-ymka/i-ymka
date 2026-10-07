@@ -1,41 +1,50 @@
-## Aleksandra — automation & AI engineer
+## Aleksandra — Python developer, data and automation
 
-Automation, scrapers, bots and AI integrations for clients by trade.
-In my own time I build full-stack web products end to end.
-
----
-
-### Full-stack products (built solo)
-
-| product | what it does | stack |
-|---------|--------------|-------|
-| [Creatdrop](https://creatdrop.com) | creator storefront — profiles, product sales, subscriptions, marketplace | Next.js · Neon · Clerk · Paddle |
-| [WaitRocket](https://waitrocket.com) | viral waitlist builder — referral loops, embeddable widget, Pro tier | Next.js · Neon · Clerk · Paddle |
-| [OGzap](https://ogzap.com) | auto OG-image generator — live screenshot rendering, CDN-cached API | Next.js · serverless Chromium |
-| [OurLexica](https://ourlexica.com) | pair-based language learning — partners teach each other their languages | React · TypeScript |
+I build data pipelines, ML models and automation in Python, mostly for clients. I work AI-first
+and spend most of my time checking what the code actually does.
 
 ---
 
-### Client work — automation & data
+### Open source
+
+- [napari#9656](https://github.com/napari/napari/pull/9656) — make the Shapes path and polygon
+  tests deterministic (flaky test from issue #7960)
+- [wokwi-autoroute](https://github.com/i-ymka/wokwi-autoroute) — auto-router for Wokwi circuit
+  diagrams: placement search and a grid A* wire router
+- [TQVaultAE-Linux](https://github.com/i-ymka/TQVaultAE-Linux) — native Linux port of a Windows-only
+  open-source save editor, new Avalonia UI, 1,635 unit tests
+
+---
+
+### Data and science work (client projects)
 
 | what | stack |
 |------|-------|
-| Voice AI agent — qualifies callers and books them into a calendar | Vapi · Make.com · OpenAI |
-| [eBay listing monitor](https://github.com/i-ymka/eBay-parser) — webhook alerts on new listings, proxy rotation, anti-bot handling | Python · Playwright |
-| Workflow automations for recurring client operations | n8n · Make.com |
-| [comment-translator](https://github.com/i-ymka/comment-translator) — VS Code extension, in-editor DeepL | TypeScript |
-| [maybank2ynab](https://github.com/i-ymka/maybank2ynab) — PDF statement parser, runs in browser | JavaScript |
+| Lake-effect snowfall forecast for a meteorologist — two-stage model on GFS data, validated walk-forward over eight winters (AUC 0.958) | Python · XGBoost · scikit-learn |
+| Geospatial pipeline over 770,000 OpenStreetMap buildings with SRTM elevation, cross-checked against a second elevation model | Python · Overpass API |
+| Parallel processing layer for a DINOv2 image classifier — task queue with retries and live progress | Python · Celery · Redis · Streamlit |
+| Multi-tenant network monitoring dashboard, verified by a 35-check suite | Grafana · VictoriaMetrics |
+
+---
+
+### Other repos
+
+- [polymarket-btc-5m-strategy-tester](https://github.com/i-ymka/polymarket-btc-5m-strategy-tester) — pluggable strategy simulator with backtesting
+- [eBay-parser](https://github.com/i-ymka/eBay-parser) — listing monitor with alerts and proxy support
+- [comment-translator](https://github.com/i-ymka/comment-translator) — VS Code extension, in-editor DeepL translation
+- [maybank2ynab](https://github.com/i-ymka/maybank2ynab) — bank statement PDF importer that runs in the browser
 
 ---
 
 ### Stack
 
 ```python
-full_stack = ["Next.js", "React", "TypeScript", "Node", "PostgreSQL / Neon", "Prisma", "Clerk", "Stripe / Paddle", "Tailwind"]
-ai         = ["OpenAI", "Claude", "AI SDK", "Vapi"]
-automation = ["n8n", "Make.com", "Python", "Playwright", "webhooks"]
+core     = ["Python", "SQL", "pandas", "scikit-learn", "XGBoost", "pytest", "Git", "Docker"]
+data     = ["PostgreSQL", "SQLite", "Redis", "Celery", "Grafana", "Qlik"]
+web      = ["TypeScript", "Next.js", "React"]
+ai       = ["Claude Code", "OpenAI and Claude APIs"]
 ```
 
 ---
 
-open to work · [iymka.com/automation](https://iymka.com/automation)
+[iymka.com](https://iymka.com) · [LinkedIn](https://www.linkedin.com/in/aleksandra-tarskaia)
