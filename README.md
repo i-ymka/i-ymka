@@ -34,7 +34,7 @@ There's more, sorted by trouble: [reports and dashboards](https://iymka.com/visu
 - [Show all dimension values in a Qlik Sense table, even with no data, even under section access](https://iymka.com/articles/qlik-sense-show-all-dimension-values/)
 - [I lost a village in the Alps. How to check a report you didn't make](https://iymka.com/articles/lost-village-in-the-alps/)
 
-### And thirteen things of my own
+### And fourteen things of my own
 
 They're all online, from a bank statement converter to bees that live at the bottom of your screen: [iymka.com/products](https://iymka.com/products/)
 
