@@ -28,10 +28,11 @@ No repositories for these. Each title opens the whole story.
 
 There's more, sorted by trouble: [reports and dashboards](https://iymka.com/visualization/) · [automation](https://iymka.com/automation/) · [data from websites](https://iymka.com/scraping/) · [tracking](https://iymka.com/tracking/) · [websites](https://iymka.com/web/) · [forecasts and models](https://iymka.com/ml/) · [ESP32 and Arduino](https://iymka.com/embedded/)
 
-### Two fixes I wrote down
+### Two fixes I wrote down, and one lost village
 
 - [Why a monday.com mirror column comes out empty in your automation, and where the value is](https://iymka.com/articles/monday-mirror-column-empty/)
 - [Show all dimension values in a Qlik Sense table, even with no data, even under section access](https://iymka.com/articles/qlik-sense-show-all-dimension-values/)
+- [I lost a village in the Alps. How to check a report you didn't make](https://iymka.com/articles/lost-village-in-the-alps/)
 
 ### And thirteen things of my own
 
