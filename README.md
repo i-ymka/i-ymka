@@ -21,18 +21,19 @@ No repositories for these. Each title opens the whole story.
 - [18% closer to the truth than the weather model it corrects.](https://iymka.com/ml/lake-effect-snowfall-model/) A snowfall forecast for a meteorologist near Lake Michigan, tested on eight winters it had never seen. Python, XGBoost, scikit-learn.
 - [770,000 buildings in, 153 lonely ones out.](https://iymka.com/scraping/mountain-buildings-gis/) A client was looking for houses in the Italian Alps: above 1000 metres, facing the sun, no neighbours. Nobody sells that list. Python, OpenStreetMap, SRTM.
 - [The model was fine. The app froze on every batch.](https://iymka.com/ml/image-classifier-at-scale/) 30,000 wildlife photos to sort, and the interface locked until the last one was done. Now the photos go through a queue and the app stays alive. Celery, Redis, Streamlit.
-- [One dashboard for all the customers.](https://iymka.com/visualization/grafana-network-monitoring/) A network company shows every customer their own switches. Fix it once and it's fixed for everybody. Grafana, VictoriaMetrics.
+- [One dashboard for all the customers.](https://iymka.com/visualization/grafana-network-monitoring/) A network company runs one Grafana for many customers. Fix the dashboard once and it's fixed for everybody. Grafana, VictoriaMetrics.
 - [The report counted things twice, and then it died.](https://iymka.com/visualization/qlik-report-repair/) Repaired on a copy first, then in the real one. Qlik Sense.
 - [Every PO and invoice, from Monday into Xero, PDF and all.](https://iymka.com/automation/monday-xero-sync/) Nobody types the invoice a second time. Make, Monday.com, Xero.
 - [Eight ad networks, and all eight were lied to.](https://iymka.com/tracking/shopify-pixels-ga4/) One sale counted as two, and some sales were worth $0. Now one sale is one sale. Voluum, Meta Conversions API.
 
 There's more, sorted by trouble: [reports and dashboards](https://iymka.com/visualization/) · [automation](https://iymka.com/automation/) · [data from websites](https://iymka.com/scraping/) · [tracking](https://iymka.com/tracking/) · [websites](https://iymka.com/web/) · [forecasts and models](https://iymka.com/ml/) · [ESP32 and Arduino](https://iymka.com/embedded/)
 
-### Two fixes I wrote down, and one lost village
+### Two fixes I wrote down, one lost village, and a hotel in the school's dashboard
 
 - [Why a monday.com mirror column comes out empty in your automation, and where the value is](https://iymka.com/articles/monday-mirror-column-empty/)
 - [Show all dimension values in a Qlik Sense table, even with no data, even under section access](https://iymka.com/articles/qlik-sense-show-all-dimension-values/)
 - [I lost a village in the Alps. How to check a report you didn't make](https://iymka.com/articles/lost-village-in-the-alps/)
+- [One Grafana dashboard for many customers. I signed in as one of them and went looking for the others](https://iymka.com/articles/grafana-multi-tenant-dashboard/)
 
 ### And fourteen things of my own
 
